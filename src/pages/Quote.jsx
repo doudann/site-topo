@@ -4,7 +4,7 @@ import { useCart } from '../context/Cart.jsx';
 import { submitQuote, isStatic } from '../services/api.js';
 import { formatFcfa, daysBetween, rentalPrice } from '../utils/format.js';
 
-const WHATSAPP = '237600000000'; // TODO : remplacer par le vrai numéro
+const WHATSAPP = '237699899891';
 
 export default function Quote() {
   const { lines, remove, clear } = useCart();
