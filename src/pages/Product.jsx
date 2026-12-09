@@ -26,7 +26,7 @@ export default function Product() {
       .then(setDispo).catch((x) => setDispo({ erreur: x.message }));
   }, [e, mode, dates, qty]);
 
-  if (error) return <div className="container page"><p className="error">{error}</p><Link to="/">← Retour</Link></div>;
+  if (error) return <div className="container page"><p className="error">{error}</p><Link to="/catalogue">← Retour</Link></div>;
   if (!e) return <div className="container page">Chargement…</div>;
 
   const days = daysBetween(dates.debut, dates.fin);
@@ -48,11 +48,12 @@ export default function Product() {
 
   return (
     <div className="container page">
-      <Link to="/" className="back">← Catalogue</Link>
+      <Link to="/catalogue" className="back">← Catalogue</Link>
       <div className="product">
         <div>
           <ProductIllustration item={e} className="large" />
           <ul className="highlights">{e.highlights.map((h) => <li key={h}>{h}</li>)}</ul>
+          <Link className="btn ghost-dark full" to={`/equipement/${e.slug}/stock`}>Voir le stock disponible ({e.stockSale + e.stockRent} appareils) →</Link>
         </div>
         <div>
           <span className="tag">{CATEGORIES[e.category]} · {e.brand}</span>

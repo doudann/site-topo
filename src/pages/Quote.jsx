@@ -42,7 +42,7 @@ export default function Quote() {
         <p className="price">{result.reference}</p>
         <p>{result.message}</p>
         <a className="btn" href={`https://wa.me/${WHATSAPP}?text=${msg}`} target="_blank" rel="noreferrer">Confirmer sur WhatsApp</a>
-        <p><Link to="/">← Retour au catalogue</Link></p>
+        <p><Link to="/catalogue">← Retour au catalogue</Link></p>
       </div>
     );
   }
@@ -50,7 +50,7 @@ export default function Quote() {
   return (
     <div className="container page">
       <h1>Mon devis</h1>
-      {!lines.length ? <p className="muted">Votre devis est vide. <Link to="/">Parcourir le catalogue</Link></p> : (
+      {!lines.length ? <p className="muted">Votre devis est vide. <Link to="/catalogue">Parcourir le catalogue</Link></p> : (
         <div className="quote">
           <div>
             <table className="specs">

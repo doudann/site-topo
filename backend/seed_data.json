@@ -338,5 +338,464 @@
       "Constante 0 mm",
       "Bipied CTP104"
     ]
+  },
+  {
+    "id": 9,
+    "slug": "dji-inspire-3",
+    "name": "DJI Inspire 3",
+    "brand": "DJI",
+    "category": "drone",
+    "disciplineTags": [
+      "inspection",
+      "cartographie"
+    ],
+    "imageUrl": "./images/equipements/dji-inspire-3.webp",
+    "condition": "Excellent",
+    "summary": "Drone haut de gamme avec RTK intégré, pour l'inspection d'ouvrages et les images de chantier en très haute définition.",
+    "saleAvailable": true,
+    "salePriceFcfa": 9800000,
+    "stockSale": 1,
+    "rentAvailable": true,
+    "rentDailyFcfa": 120000,
+    "depositFcfa": 2000000,
+    "stockRent": 1,
+    "serviceYear": 2024,
+    "usageMetric": "64 h de vol",
+    "precisionFactory": "RTK H : 1 cm + 1 ppm",
+    "precisionAfterCalibration": "RTK H : 1,1 cm",
+    "residualError": "0,3 cm",
+    "lastCalibrationDate": "2026-10-20",
+    "nextCalibrationDate": "2027-04-20",
+    "calibrationLab": "Banc TERRA-MÈTRE Yaoundé",
+    "certificateRef": "CAL-2026-1020-INS3",
+    "serialPrefix": "INS3-",
+    "warrantyOrSupport": "Support 6 mois inclus",
+    "includedAccessories": [
+      "Caméra X9-8K",
+      "4 batteries TB51",
+      "Valise rigide"
+    ],
+    "highlights": [
+      "Capteur plein format 8K",
+      "RTK centimétrique",
+      "94 km/h"
+    ]
+  },
+  {
+    "id": 10,
+    "slug": "leica-ts07",
+    "name": "Leica FlexLine TS07",
+    "brand": "Leica",
+    "category": "station",
+    "disciplineTags": [
+      "topographie",
+      "implantation",
+      "cadastre"
+    ],
+    "imageUrl": "./images/equipements/leica-ts07.webp",
+    "condition": "Très bon",
+    "summary": "Station totale manuelle fiable et simple d'emploi, idéale pour l'implantation et le levé de détails.",
+    "saleAvailable": true,
+    "salePriceFcfa": 6200000,
+    "stockSale": 2,
+    "rentAvailable": true,
+    "rentDailyFcfa": 40000,
+    "depositFcfa": 900000,
+    "stockRent": 3,
+    "serviceYear": 2022,
+    "usageMetric": "2 100 h",
+    "precisionFactory": "Angle : 2\" / Distance : 1,5 mm + 2 ppm",
+    "precisionAfterCalibration": "Angle : 2,1\" / Distance : 1,5 mm + 2 ppm",
+    "residualError": "0,4\"",
+    "lastCalibrationDate": "2026-09-05",
+    "nextCalibrationDate": "2027-03-05",
+    "calibrationLab": "Banc TERRA-MÈTRE Yaoundé",
+    "certificateRef": "CAL-2026-0905-TS07",
+    "serialPrefix": "TS07-",
+    "warrantyOrSupport": "Garantie 3 mois",
+    "includedAccessories": [
+      "Batteries GEB331 x2",
+      "Chargeur",
+      "Coffret"
+    ],
+    "highlights": [
+      "Logiciel FlexField",
+      "Laser 500 m sans prisme",
+      "IP55"
+    ]
+  },
+  {
+    "id": 11,
+    "slug": "leica-gs18-t",
+    "name": "Leica GS18 T",
+    "brand": "Leica",
+    "category": "gnss",
+    "disciplineTags": [
+      "topographie",
+      "implantation",
+      "cadastre"
+    ],
+    "imageUrl": "./images/equipements/leica-gs18-t.webp",
+    "condition": "Excellent",
+    "summary": "Récepteur GNSS RTK à compensation d'inclinaison : on mesure sans mettre la canne de niveau.",
+    "saleAvailable": true,
+    "salePriceFcfa": 15500000,
+    "stockSale": 1,
+    "rentAvailable": true,
+    "rentDailyFcfa": 95000,
+    "depositFcfa": 2200000,
+    "stockRent": 2,
+    "serviceYear": 2023,
+    "usageMetric": "820 h",
+    "precisionFactory": "RTK H : 8 mm + 1 ppm / V : 15 mm + 1 ppm",
+    "precisionAfterCalibration": "H : 8 mm / V : 15 mm",
+    "residualError": "1 mm",
+    "lastCalibrationDate": "2026-10-10",
+    "nextCalibrationDate": "2027-04-10",
+    "calibrationLab": "Banc TERRA-MÈTRE Yaoundé",
+    "certificateRef": "CAL-2026-1010-GS18",
+    "serialPrefix": "GS18-",
+    "warrantyOrSupport": "Support 6 mois inclus",
+    "includedAccessories": [
+      "Carnet CS20",
+      "Canne carbone",
+      "Batteries x2",
+      "Valise"
+    ],
+    "highlights": [
+      "Inclinaison sans calibration",
+      "555 canaux",
+      "Radio intégrée"
+    ]
+  },
+  {
+    "id": 12,
+    "slug": "leica-icon-gps-70",
+    "name": "Leica iCON gps 70",
+    "brand": "Leica",
+    "category": "gnss",
+    "disciplineTags": [
+      "implantation",
+      "genie-civil"
+    ],
+    "imageUrl": "./images/equipements/leica-icon-gps-70.webp",
+    "condition": "Très bon",
+    "summary": "Récepteur GNSS pour la construction : implantation de routes, plateformes et réseaux.",
+    "saleAvailable": true,
+    "salePriceFcfa": 7400000,
+    "stockSale": 1,
+    "rentAvailable": true,
+    "rentDailyFcfa": 55000,
+    "depositFcfa": 1200000,
+    "stockRent": 2,
+    "serviceYear": 2022,
+    "usageMetric": "1 400 h",
+    "precisionFactory": "RTK H : 8 mm + 1 ppm",
+    "precisionAfterCalibration": "H : 9 mm",
+    "residualError": "1 mm",
+    "lastCalibrationDate": "2026-08-02",
+    "nextCalibrationDate": "2027-02-02",
+    "calibrationLab": "Banc TERRA-MÈTRE Yaoundé",
+    "certificateRef": "CAL-2026-0802-IC70",
+    "serialPrefix": "IC70-",
+    "warrantyOrSupport": "Garantie 3 mois",
+    "includedAccessories": [
+      "Tablette iCON CC80",
+      "Support",
+      "Câbles"
+    ],
+    "highlights": [
+      "Écran intégré",
+      "Base ou mobile",
+      "Conçu pour le BTP"
+    ]
+  },
+  {
+    "id": 13,
+    "slug": "leica-ls15",
+    "name": "Leica LS15",
+    "brand": "Leica",
+    "category": "niveau",
+    "disciplineTags": [
+      "nivellement",
+      "genie-civil"
+    ],
+    "imageUrl": "./images/equipements/leica-ls15.webp",
+    "condition": "Excellent",
+    "summary": "Niveau numérique de haute précision pour le nivellement de précision et la surveillance de tassements.",
+    "saleAvailable": true,
+    "salePriceFcfa": 7900000,
+    "stockSale": 1,
+    "rentAvailable": true,
+    "rentDailyFcfa": 45000,
+    "depositFcfa": 1000000,
+    "stockRent": 2,
+    "serviceYear": 2023,
+    "usageMetric": "950 h",
+    "precisionFactory": "0,2 mm/km (mire invar)",
+    "precisionAfterCalibration": "0,2 mm/km",
+    "residualError": "0,02 mm",
+    "lastCalibrationDate": "2026-09-28",
+    "nextCalibrationDate": "2027-03-28",
+    "calibrationLab": "Banc TERRA-MÈTRE Yaoundé",
+    "certificateRef": "CAL-2026-0928-LS15",
+    "serialPrefix": "LS15-",
+    "warrantyOrSupport": "Support 6 mois inclus",
+    "includedAccessories": [
+      "Batteries x2",
+      "Coffret",
+      "Logiciel embarqué"
+    ],
+    "highlights": [
+      "Lecture automatique",
+      "Autofocus",
+      "Écran tactile"
+    ]
+  },
+  {
+    "id": 14,
+    "slug": "leica-sprinter-250m",
+    "name": "Leica Sprinter 250M",
+    "brand": "Leica",
+    "category": "niveau",
+    "disciplineTags": [
+      "nivellement",
+      "genie-civil"
+    ],
+    "imageUrl": "./images/equipements/leica-sprinter-250m.webp",
+    "condition": "Très bon",
+    "summary": "Niveau électronique simple : lecture de la hauteur et de la distance sur la mire en un bouton.",
+    "saleAvailable": true,
+    "salePriceFcfa": 1450000,
+    "stockSale": 3,
+    "rentAvailable": true,
+    "rentDailyFcfa": 12000,
+    "depositFcfa": 250000,
+    "stockRent": 4,
+    "serviceYear": 2022,
+    "usageMetric": "1 800 h",
+    "precisionFactory": "0,7 mm/km",
+    "precisionAfterCalibration": "0,7 mm/km",
+    "residualError": "0,1 mm",
+    "lastCalibrationDate": "2026-07-15",
+    "nextCalibrationDate": "2027-01-15",
+    "calibrationLab": "Banc TERRA-MÈTRE Yaoundé",
+    "certificateRef": "CAL-2026-0715-SP25",
+    "serialPrefix": "SP25-",
+    "warrantyOrSupport": "Garantie 3 mois",
+    "includedAccessories": [
+      "Piles AA",
+      "Housse",
+      "Mire code-barres"
+    ],
+    "highlights": [
+      "Lecture électronique",
+      "Mémoire 1 000 points",
+      "IP55"
+    ]
+  },
+  {
+    "id": 15,
+    "slug": "leica-na720",
+    "name": "Leica NA720",
+    "brand": "Leica",
+    "category": "niveau",
+    "disciplineTags": [
+      "nivellement",
+      "genie-civil"
+    ],
+    "imageUrl": "./images/equipements/leica-na720.webp",
+    "condition": "Bon",
+    "summary": "Niveau optique automatique robuste pour les chantiers de bâtiment et de voirie.",
+    "saleAvailable": true,
+    "salePriceFcfa": 420000,
+    "stockSale": 5,
+    "rentAvailable": true,
+    "rentDailyFcfa": 5000,
+    "depositFcfa": 80000,
+    "stockRent": 6,
+    "serviceYear": 2021,
+    "usageMetric": "—",
+    "precisionFactory": "2,5 mm/km",
+    "precisionAfterCalibration": "2,5 mm/km",
+    "residualError": "0,3 mm",
+    "lastCalibrationDate": "2026-06-20",
+    "nextCalibrationDate": "2026-12-20",
+    "calibrationLab": "Banc TERRA-MÈTRE Yaoundé",
+    "certificateRef": "CAL-2026-0620-NA72",
+    "serialPrefix": "NA72-",
+    "warrantyOrSupport": "—",
+    "includedAccessories": [
+      "Housse",
+      "Clé de réglage"
+    ],
+    "highlights": [
+      "Grossissement x20",
+      "Compensateur automatique",
+      "Très robuste"
+    ]
+  },
+  {
+    "id": 16,
+    "slug": "leica-rugby-680",
+    "name": "Leica Rugby 680",
+    "brand": "Leica",
+    "category": "laser",
+    "disciplineTags": [
+      "nivellement",
+      "genie-civil"
+    ],
+    "imageUrl": "./images/equipements/leica-rugby-680.webp",
+    "condition": "Très bon",
+    "summary": "Laser rotatif double pente pour terrassement, dallage et réglage de plateformes.",
+    "saleAvailable": true,
+    "salePriceFcfa": 2600000,
+    "stockSale": 2,
+    "rentAvailable": true,
+    "rentDailyFcfa": 25000,
+    "depositFcfa": 500000,
+    "stockRent": 3,
+    "serviceYear": 2023,
+    "usageMetric": "1 100 h",
+    "precisionFactory": "± 1,5 mm à 30 m",
+    "precisionAfterCalibration": "± 1,5 mm à 30 m",
+    "residualError": "0,2 mm",
+    "lastCalibrationDate": "2026-09-12",
+    "nextCalibrationDate": "2027-03-12",
+    "calibrationLab": "Banc TERRA-MÈTRE Yaoundé",
+    "certificateRef": "CAL-2026-0912-RG68",
+    "serialPrefix": "RG68-",
+    "warrantyOrSupport": "Garantie 3 mois",
+    "includedAccessories": [
+      "Cellule Rod Eye",
+      "Batterie Li-ion",
+      "Coffret"
+    ],
+    "highlights": [
+      "Double pente",
+      "Portée 1 100 m",
+      "IP67"
+    ]
+  },
+  {
+    "id": 17,
+    "slug": "leica-disto-x4",
+    "name": "Leica DISTO X4",
+    "brand": "Leica",
+    "category": "laser",
+    "disciplineTags": [
+      "batiment",
+      "topographie"
+    ],
+    "imageUrl": "./images/equipements/leica-disto-x4.webp",
+    "condition": "Excellent",
+    "summary": "Télémètre laser de poche pour mesurer distances, surfaces et volumes en intérieur comme en extérieur.",
+    "saleAvailable": true,
+    "salePriceFcfa": 310000,
+    "stockSale": 8,
+    "rentAvailable": true,
+    "rentDailyFcfa": 3000,
+    "depositFcfa": 60000,
+    "stockRent": 10,
+    "serviceYear": 2024,
+    "usageMetric": "—",
+    "precisionFactory": "± 1 mm",
+    "precisionAfterCalibration": "± 1 mm",
+    "residualError": "0,1 mm",
+    "lastCalibrationDate": "2026-10-01",
+    "nextCalibrationDate": "2027-10-01",
+    "calibrationLab": "Banc TERRA-MÈTRE Yaoundé",
+    "certificateRef": "CTL-2026-1001-DX4",
+    "serialPrefix": "DX4-",
+    "warrantyOrSupport": "—",
+    "includedAccessories": [
+      "Housse",
+      "Dragonne"
+    ],
+    "highlights": [
+      "Portée 150 m",
+      "Viseur caméra",
+      "Bluetooth"
+    ]
+  },
+  {
+    "id": 18,
+    "slug": "leica-lino-l2p5g",
+    "name": "Leica Lino L2P5G",
+    "brand": "Leica",
+    "category": "laser",
+    "disciplineTags": [
+      "batiment"
+    ],
+    "imageUrl": "./images/equipements/leica-lino-l2p5g.webp",
+    "condition": "Excellent",
+    "summary": "Laser lignes et points vert pour l'implantation intérieure : cloisons, faux plafonds, carrelage.",
+    "saleAvailable": true,
+    "salePriceFcfa": 520000,
+    "stockSale": 4,
+    "rentAvailable": true,
+    "rentDailyFcfa": 6000,
+    "depositFcfa": 100000,
+    "stockRent": 4,
+    "serviceYear": 2024,
+    "usageMetric": "—",
+    "precisionFactory": "± 0,2 mm/m",
+    "precisionAfterCalibration": "± 0,2 mm/m",
+    "residualError": "0,05 mm/m",
+    "lastCalibrationDate": "2026-10-01",
+    "nextCalibrationDate": "2027-10-01",
+    "calibrationLab": "Banc TERRA-MÈTRE Yaoundé",
+    "certificateRef": "CTL-2026-1001-LINO",
+    "serialPrefix": "LINO-",
+    "warrantyOrSupport": "—",
+    "includedAccessories": [
+      "Support magnétique",
+      "Batterie",
+      "Coffret"
+    ],
+    "highlights": [
+      "Laser vert visible",
+      "Auto-nivelant",
+      "5 points d'aplomb"
+    ]
+  },
+  {
+    "id": 19,
+    "slug": "mire-leica-gss111",
+    "name": "Mire Leica GSS111 (4 m)",
+    "brand": "Leica",
+    "category": "accessoire",
+    "disciplineTags": [
+      "nivellement"
+    ],
+    "imageUrl": "./images/equipements/mire-leica-gss111.webp",
+    "condition": "Très bon",
+    "summary": "Mire télescopique graduée en aluminium, compatible niveaux optiques et numériques.",
+    "saleAvailable": true,
+    "salePriceFcfa": 95000,
+    "stockSale": 10,
+    "rentAvailable": true,
+    "rentDailyFcfa": 1500,
+    "depositFcfa": 20000,
+    "stockRent": 12,
+    "serviceYear": 2023,
+    "usageMetric": "—",
+    "precisionFactory": "Graduation : ± 0,5 mm",
+    "precisionAfterCalibration": "—",
+    "residualError": "—",
+    "lastCalibrationDate": "2026-05-10",
+    "nextCalibrationDate": "2027-05-10",
+    "calibrationLab": "Banc TERRA-MÈTRE Yaoundé",
+    "certificateRef": "CTL-2026-0510-GSS",
+    "serialPrefix": "GSS-",
+    "warrantyOrSupport": "—",
+    "includedAccessories": [
+      "Nivelle sphérique",
+      "Housse"
+    ],
+    "highlights": [
+      "4 m en 4 éléments",
+      "Face code-barres + face E"
+    ]
   }
 ]
