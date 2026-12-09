@@ -48,7 +48,7 @@ def test_overlaps():
 def test_health_and_list(client):
     assert client.get("/api/health").json()["status"] == "ok"
     items = client.get("/api/equipements").json()
-    assert len(items) == 8 and "rentDailyFcfa" in items[0]
+    assert len(items) == 19 and "rentDailyFcfa" in items[0]
     assert all(i["category"] == "drone" for i in client.get("/api/equipements?category=drone").json())
 
 

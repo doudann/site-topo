@@ -39,7 +39,7 @@ python -m venv .venv
 pip install -r requirements.txt
 copy .env.example .env          # Linux : cp .env.example .env
 alembic upgrade head            # crée les tables
-python seed.py                  # 8 équipements + unités + historique de calibrage
+python seed.py                  # 19 équipements + unités + historique de calibrage
 uvicorn app.main:app --reload   # http://localhost:8000/docs
 pytest                          # 16 tests (remises, chevauchements, devis)
 ```
