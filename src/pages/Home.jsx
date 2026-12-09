@@ -1,5 +1,6 @@
 import { Link } from 'react-router-dom';
 import { equipments } from '../data/equipments.js';
+import { catByKey } from '../data/categories.js';
 
 const WHATSAPP = '237699899891';
 
@@ -87,7 +88,7 @@ export default function Home() {
                 <h3>{f.titre}</h3>
                 <p>{f.texte}</p>
                 <ul className="pills">{f.usages.map((u) => <li key={u}>{u}</li>)}</ul>
-                <Link to={`/catalogue?category=${f.cat}`}>Voir les {count(f.cat)} modèles →</Link>
+                <Link to={`/catalogue/${catByKey(f.cat).slug}`}>Voir les {count(f.cat)} modèles →</Link>
               </div>
             </article>
           ))}
