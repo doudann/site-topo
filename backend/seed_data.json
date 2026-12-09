@@ -1,0 +1,342 @@
+[
+  {
+    "id": 1,
+    "slug": "dji-matrice-350-rtk-p1",
+    "name": "DJI Matrice 350 RTK + Zenmuse P1",
+    "brand": "DJI",
+    "category": "drone",
+    "disciplineTags": [
+      "photogrammetrie",
+      "cartographie",
+      "inspection"
+    ],
+    "imageUrl": "./images/equipements/dji-matrice-350-rtk-p1.webp",
+    "condition": "Excellent",
+    "summary": "Plateforme drone professionnelle avec capteur plein format 45 MP pour la photogrammétrie de précision.",
+    "saleAvailable": true,
+    "salePriceFcfa": 12500000,
+    "stockSale": 1,
+    "rentAvailable": true,
+    "rentDailyFcfa": 150000,
+    "depositFcfa": 2500000,
+    "stockRent": 2,
+    "serviceYear": 2023,
+    "usageMetric": "142 h de vol",
+    "precisionFactory": "H : 3 cm / V : 5 cm (sans GCP)",
+    "precisionAfterCalibration": "H : 2,8 cm / V : 4,6 cm",
+    "residualError": "0,4 cm",
+    "lastCalibrationDate": "2026-09-14",
+    "nextCalibrationDate": "2027-03-14",
+    "calibrationLab": "Banc TERRA-MÈTRE Yaoundé",
+    "certificateRef": "CAL-2026-0914-M350",
+    "serialPrefix": "M350-",
+    "warrantyOrSupport": "Support 6 mois inclus",
+    "includedAccessories": [
+      "2 paires de batteries TB65",
+      "Station de charge",
+      "Radiocommande RC Plus",
+      "Valise de transport"
+    ],
+    "highlights": [
+      "55 min d'autonomie",
+      "IP55",
+      "RTK intégré"
+    ]
+  },
+  {
+    "id": 2,
+    "slug": "dji-mavic-3-enterprise-rtk",
+    "name": "DJI Mavic 3 Enterprise RTK",
+    "brand": "DJI",
+    "category": "drone",
+    "disciplineTags": [
+      "photogrammetrie",
+      "cartographie"
+    ],
+    "imageUrl": "./images/equipements/dji-mavic-3-enterprise-rtk.webp",
+    "condition": "Très bon",
+    "summary": "Drone compact RTK, idéal pour les levés rapides de chantiers et parcelles.",
+    "saleAvailable": true,
+    "salePriceFcfa": 3900000,
+    "stockSale": 2,
+    "rentAvailable": true,
+    "rentDailyFcfa": 60000,
+    "depositFcfa": 800000,
+    "stockRent": 3,
+    "serviceYear": 2024,
+    "usageMetric": "87 h de vol",
+    "precisionFactory": "H : 1 cm + 1 ppm / V : 1,5 cm + 1 ppm",
+    "precisionAfterCalibration": "H : 1,1 cm / V : 1,6 cm",
+    "residualError": "0,3 cm",
+    "lastCalibrationDate": "2026-10-02",
+    "nextCalibrationDate": "2027-04-02",
+    "calibrationLab": "Banc TERRA-MÈTRE Yaoundé",
+    "certificateRef": "CAL-2026-1002-M3E",
+    "serialPrefix": "M3E-",
+    "warrantyOrSupport": "Garantie 3 mois",
+    "includedAccessories": [
+      "Module RTK",
+      "3 batteries",
+      "Hub de charge",
+      "Sacoche"
+    ],
+    "highlights": [
+      "Obturateur mécanique",
+      "45 min de vol",
+      "Léger : 920 g"
+    ]
+  },
+  {
+    "id": 3,
+    "slug": "topcon-gt-1200",
+    "name": "Topcon GT-1200",
+    "brand": "Topcon",
+    "category": "station",
+    "disciplineTags": [
+      "implantation",
+      "topographie",
+      "genie-civil"
+    ],
+    "imageUrl": "./images/equipements/topcon-gt-1200.webp",
+    "condition": "Excellent",
+    "summary": "Station totale robotisée 1\" pour implantation et levés à un opérateur.",
+    "saleAvailable": true,
+    "salePriceFcfa": 18500000,
+    "stockSale": 1,
+    "rentAvailable": true,
+    "rentDailyFcfa": 120000,
+    "depositFcfa": 3000000,
+    "stockRent": 1,
+    "serviceYear": 2022,
+    "usageMetric": "1 850 h",
+    "precisionFactory": "Angle : 1\" / Distance : 1 mm + 2 ppm",
+    "precisionAfterCalibration": "Angle : 1,1\" / Distance : 1 mm + 2 ppm",
+    "residualError": "0,2\"",
+    "lastCalibrationDate": "2026-08-21",
+    "nextCalibrationDate": "2027-02-21",
+    "calibrationLab": "Banc TERRA-MÈTRE Yaoundé",
+    "certificateRef": "CAL-2026-0821-GT12",
+    "serialPrefix": "GT12-",
+    "warrantyOrSupport": "Support 6 mois inclus",
+    "includedAccessories": [
+      "Carnet FC-6000",
+      "Prisme 360°",
+      "Batteries x2",
+      "Coffret"
+    ],
+    "highlights": [
+      "Robotisée",
+      "UltraSonic Drive",
+      "Portée 1 000 m sans prisme"
+    ]
+  },
+  {
+    "id": 4,
+    "slug": "topcon-gm-55",
+    "name": "Topcon GM-55",
+    "brand": "Topcon",
+    "category": "station",
+    "disciplineTags": [
+      "topographie",
+      "implantation",
+      "cadastre"
+    ],
+    "imageUrl": "./images/equipements/topcon-gm-55.webp",
+    "condition": "Très bon",
+    "summary": "Station totale mécanique 5\", robuste et simple, parfaite pour le cadastre et le BTP.",
+    "saleAvailable": true,
+    "salePriceFcfa": 4800000,
+    "stockSale": 3,
+    "rentAvailable": true,
+    "rentDailyFcfa": 35000,
+    "depositFcfa": 700000,
+    "stockRent": 4,
+    "serviceYear": 2021,
+    "usageMetric": "2 400 h",
+    "precisionFactory": "Angle : 5\" / Distance : 2 mm + 2 ppm",
+    "precisionAfterCalibration": "Angle : 5\" / Distance : 2 mm + 2 ppm",
+    "residualError": "0,8\"",
+    "lastCalibrationDate": "2026-07-30",
+    "nextCalibrationDate": "2027-01-30",
+    "calibrationLab": "Banc TERRA-MÈTRE Yaoundé",
+    "certificateRef": "CAL-2026-0730-GM55",
+    "serialPrefix": "GM55-",
+    "warrantyOrSupport": "Garantie 3 mois",
+    "includedAccessories": [
+      "Batterie BDC72 x2",
+      "Chargeur",
+      "Coffret",
+      "Housse pluie"
+    ],
+    "highlights": [
+      "IP66",
+      "Bluetooth",
+      "500 m sans prisme"
+    ]
+  },
+  {
+    "id": 5,
+    "slug": "trimble-r12i",
+    "name": "Trimble R12i",
+    "brand": "Trimble",
+    "category": "gnss",
+    "disciplineTags": [
+      "topographie",
+      "cadastre",
+      "implantation"
+    ],
+    "imageUrl": "./images/equipements/trimble-r12i.webp",
+    "condition": "Excellent",
+    "summary": "Récepteur GNSS haut de gamme avec compensation d'inclinaison IMU (TIP).",
+    "saleAvailable": true,
+    "salePriceFcfa": 14500000,
+    "stockSale": 1,
+    "rentAvailable": true,
+    "rentDailyFcfa": 90000,
+    "depositFcfa": 2000000,
+    "stockRent": 2,
+    "serviceYear": 2023,
+    "usageMetric": "960 h",
+    "precisionFactory": "RTK H : 8 mm + 1 ppm / V : 15 mm + 1 ppm",
+    "precisionAfterCalibration": "H : 8 mm / V : 14 mm",
+    "residualError": "1 mm",
+    "lastCalibrationDate": "2026-10-18",
+    "nextCalibrationDate": "2027-04-18",
+    "calibrationLab": "Banc TERRA-MÈTRE Yaoundé",
+    "certificateRef": "CAL-2026-1018-R12I",
+    "serialPrefix": "R12I-",
+    "warrantyOrSupport": "Support 6 mois inclus",
+    "includedAccessories": [
+      "Contrôleur TSC7",
+      "Canne 2 m",
+      "Batteries x2",
+      "Valise"
+    ],
+    "highlights": [
+      "ProPoint",
+      "Inclinaison IMU",
+      "672 canaux"
+    ]
+  },
+  {
+    "id": 6,
+    "slug": "trimble-r580",
+    "name": "Trimble R580",
+    "brand": "Trimble",
+    "category": "gnss",
+    "disciplineTags": [
+      "cartographie",
+      "sig"
+    ],
+    "imageUrl": "./images/equipements/trimble-r580.webp",
+    "condition": "Bon",
+    "summary": "Récepteur GNSS de cartographie SIG, précision centimétrique avec smartphone ou tablette.",
+    "saleAvailable": true,
+    "salePriceFcfa": 3200000,
+    "stockSale": 2,
+    "rentAvailable": true,
+    "rentDailyFcfa": 30000,
+    "depositFcfa": 500000,
+    "stockRent": 3,
+    "serviceYear": 2022,
+    "usageMetric": "1 300 h",
+    "precisionFactory": "RTK : 1 cm + 1 ppm",
+    "precisionAfterCalibration": "RTK : 1,1 cm",
+    "residualError": "1 mm",
+    "lastCalibrationDate": "2026-06-12",
+    "nextCalibrationDate": "2026-12-12",
+    "calibrationLab": "Banc TERRA-MÈTRE Yaoundé",
+    "certificateRef": "CAL-2026-0612-R580",
+    "serialPrefix": "R580-",
+    "warrantyOrSupport": "Garantie 3 mois",
+    "includedAccessories": [
+      "Support canne",
+      "Câble USB",
+      "Housse"
+    ],
+    "highlights": [
+      "Compatible ArcGIS Field Maps",
+      "Bluetooth",
+      "Léger"
+    ]
+  },
+  {
+    "id": 7,
+    "slug": "trepied-leica-gst20-9",
+    "name": "Trépied Leica GST20-9",
+    "brand": "Leica",
+    "category": "accessoire",
+    "disciplineTags": [
+      "topographie",
+      "implantation"
+    ],
+    "imageUrl": "./images/equipements/trepied-leica-gst20-9.webp",
+    "condition": "Très bon",
+    "summary": "Trépied bois lourd, stable pour stations totales et GNSS en base.",
+    "saleAvailable": true,
+    "salePriceFcfa": 220000,
+    "stockSale": 6,
+    "rentAvailable": true,
+    "rentDailyFcfa": 3000,
+    "depositFcfa": 50000,
+    "stockRent": 8,
+    "serviceYear": 2022,
+    "usageMetric": "—",
+    "precisionFactory": "—",
+    "precisionAfterCalibration": "—",
+    "residualError": "—",
+    "lastCalibrationDate": "2026-05-10",
+    "nextCalibrationDate": "2027-05-10",
+    "calibrationLab": "Contrôle visuel atelier",
+    "certificateRef": "CTL-2026-0510-GST",
+    "serialPrefix": "GST-",
+    "warrantyOrSupport": "—",
+    "includedAccessories": [
+      "Sangle de transport"
+    ],
+    "highlights": [
+      "Hauteur 1,05–1,70 m",
+      "Embase 5/8\""
+    ]
+  },
+  {
+    "id": 8,
+    "slug": "prisme-leica-gpr121-ctp104",
+    "name": "Ensemble prisme Leica GPR121 + CTP104",
+    "brand": "Leica",
+    "category": "accessoire",
+    "disciplineTags": [
+      "topographie",
+      "implantation"
+    ],
+    "imageUrl": "./images/equipements/prisme-leica-gpr121-ctp104.webp",
+    "condition": "Excellent",
+    "summary": "Prisme circulaire professionnel avec trépied mini CTP104 pour canne.",
+    "saleAvailable": true,
+    "salePriceFcfa": 380000,
+    "stockSale": 4,
+    "rentAvailable": true,
+    "rentDailyFcfa": 5000,
+    "depositFcfa": 80000,
+    "stockRent": 6,
+    "serviceYear": 2023,
+    "usageMetric": "—",
+    "precisionFactory": "Centrage : 1 mm",
+    "precisionAfterCalibration": "Centrage : 1 mm",
+    "residualError": "0,2 mm",
+    "lastCalibrationDate": "2026-09-01",
+    "nextCalibrationDate": "2027-09-01",
+    "calibrationLab": "Banc TERRA-MÈTRE Yaoundé",
+    "certificateRef": "CAL-2026-0901-GPR",
+    "serialPrefix": "GPR-",
+    "warrantyOrSupport": "—",
+    "includedAccessories": [
+      "Porte-prisme GPH1",
+      "Housse"
+    ],
+    "highlights": [
+      "Constante 0 mm",
+      "Bipied CTP104"
+    ]
+  }
+]
